@@ -139,3 +139,8 @@ GPU切换助手/
 ## 📄 License
 
 本项目基于 [MIT License](LICENSE) 开源。
+
+## 相关工具与实战笔记
+
+- 🧭 **工具与项目门户**：[sakurajh.xyz](https://sakurajh.xyz/) — 更多开源桌面工具、科学计算流程与在线作品总览
+- 📝 **实战技术笔记**：[sakura.work.gd](https://www.sakura.work.gd/) — 2017 年起 109+ 篇 STM32 / Java / MySQL / FastAPI 实战复盘
